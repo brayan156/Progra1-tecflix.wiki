@@ -1,2 +1,4 @@
 En el presente proyecto se desea crear un sistema de visualización para una base de datos de películas o series de televisión con sus principales características a los usuarios, donde se espera desarrollar las habilidades de programación en C++ de los estudiantes de la carrera de ingeniería en computadores así como sus conceptos básicos en programación orientada a objetos.
+
+
 El objetivo es aprender el manejo de memoria para no sobrecargar el sistema cuando se manejen grandes cantidades de datos y solo utilizar el espacio en memoria necesario para optimizar la fluidez de la aplicación para ello se deberá aprender acerca de paginación en c++ y brindar al cliente diferentes formas de ver las tarjetas que muestran la información de las películas o series, ademas de usar patrones de diseño para una mejor organización y simplificación en el código.
