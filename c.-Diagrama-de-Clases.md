@@ -1,0 +1,1 @@
+![](https://github.com/brayan156/Progra1-tecflix/blob/master/wiki-imagenes/progra_1_diag-clase.png)
